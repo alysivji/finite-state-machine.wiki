@@ -18,6 +18,6 @@ packaging and releasing Python libraries.
 
 ```console
 pip install flit
-flit build --format sdist
+flit build
 flit publish --repository testpypi
 ```
